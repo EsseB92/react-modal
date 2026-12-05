@@ -130,3 +130,7 @@ const contentBody = (
 ```
 
 ![Alt text](image.png)
+
+---
+
+Réalisé par [Erdus](https://erdus.fr) — Bertrand Sudre, développeur web indépendant.
