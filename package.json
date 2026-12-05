@@ -1,6 +1,6 @@
 {
   "name": "@esseb92/react-modal",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A reusable React modal component with customizable styles.",
   "main": "./src/Modal.jsx",
   "module": "./src/Modal.jsx",
@@ -27,12 +27,12 @@
     "react",
     "modal"
   ],
-  "author": "EsseB92",
+  "author": "Bertrand Sudre (https://erdus.fr)",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/EsseB92/react-modal/issues"
   },
-  "homepage": "https://github.com/EsseB92/react-modal#readme",
+  "homepage": "https://erdus.fr",
   "browserslist": {
     "production": [
       ">0.2%",
